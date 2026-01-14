@@ -20,6 +20,12 @@ public class DataRequestController {
     @GetMapping("form/param")
     @ResponseBody
     public String helloRequestParam(@RequestParam String name, @RequestParam int age) {
-        return String.format("Hello, Request를 받은 값들, <br> name =%s, age =%d", name, age);
+        return String.format("Hello, @RequestParem으로 받은 값들, <br> name =%s, age =%d", name, age);
+    }
+
+    @PostMapping("form/param")
+    @ResponseBody
+    public String helloRequestPost(@RequestParam String name, @RequestParam int age) {
+        return String.format("Hello, @RequestParem으로 받은 값들, <br> name =%s, age =%d", name, age);
     }
 }
